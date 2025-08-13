@@ -41,7 +41,6 @@ public class CurrencyConverterGUI extends JFrame {
         mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
         mainPanel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
 
-        // Create components with styling
         fromCurrencyCombo = createStyledComboBox();
         toCurrencyCombo = createStyledComboBox();
         amountField = createStyledTextField();
